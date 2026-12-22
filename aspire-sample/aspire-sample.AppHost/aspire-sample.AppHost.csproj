@@ -10,6 +10,7 @@
 
   <ItemGroup>
     <PackageReference Include="MessagePack" Version="2.5.301" />
+    <PackageReference Include="YamlDotNet" Version="18.1.2" />
     <ProjectReference Include="..\aspire-sample.ApiService\aspire-sample.ApiService.csproj" />
     <ProjectReference Include="..\aspire-sample.Web\aspire-sample.Web.csproj" />
   </ItemGroup>
